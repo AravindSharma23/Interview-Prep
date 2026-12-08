@@ -139,3 +139,47 @@ Heavy components
 👉 Avoid for:
 
 Very small apps
+
+7. React Fiber :
+ - React Fiber is the new reconcilation architecture introduced in React 16.
+ - Its main purpose is to improve React app performance and responsiveness.
+ - Before Fiber, React's reconciliation process was synchronous. Large rendering operations could block the main thread.
+Fiber introduced the ability to:
+- Split rendering work into smaller units
+ - Pause and resume rendering work.
+ - Improve application responsiveness.
+
+8. React portals :
+  - Portals allow you to render a component outside its parent DOM hierarchy while keeping it inside the React component tree
+ Eg : popups, modal, notifications
+
+9. React Fragments :
+    - Fragments allow you to group multiple elements without adding unnecessary DOM elements.
+  Eg - without Fragments :
+    function User() {
+  return (
+    <div>
+      <h1>John</h1>
+      <p>Software Developer</p>
+    </div>
+  );
+}
+
+Eg - with fragments :
+    function User() {
+  return (
+    <React.Fragment>
+      <h1>John</h1>
+      <p>Software Developer</p>
+    </React.Fragment>
+  );
+}
+Eg - short syntax : 
+ function User() {
+  return (
+    <>
+      <h1>John</h1>
+      <p>Software Developer</p>
+    </>
+  );
+}
